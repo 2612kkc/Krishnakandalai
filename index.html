@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Krishna Chaitanya Kandalai — Engineering Manager & Solution Architect</title>
+<meta name="description" content="Portfolio of Krishna Chaitanya Kandalai — Associate Engineering Manager & Solution Architect specializing in ETL, data governance, and automation." />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg:#0b1020;
+    --panel:#0f1530;
+    --muted:#8a93ad;
+    --text:#eef2ff;
+    --accent:#6ee7ff;
+    --accent-2:#a78bfa;
+    --chip:#1c254b;
+    --border:#2d355a;
+  }
+  *{box-sizing:border-box}
+  body{
+    font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;
+    margin:0;
+    background:radial-gradient(1200px 700px at 75% -10%, #1a2250 0%, var(--bg) 60%);
+    color:var(--text);
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .container{max-width:1100px;margin:0 auto;padding:24px}
+
+  header.nav{
+    position:sticky;top:0;z-index:10;
+    background:rgba(11,16,32,.7);
+    backdrop-filter:saturate(140%) blur(8px);
+    border-bottom:1px solid var(--border);
+  }
+  .nav-inner{display:flex;justify-content:space-between;align-items:center;padding:12px 24px}
+  .nav-links a{margin-left:20px;font-size:14px;color:#cbd5ff}
+
+  .brand{display:flex;align-items:center;gap:12px}
+  .avatar{
+    width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid var(--accent);
+  }
+
+  .hero{
+    display:grid;grid-template-columns:1.1fr .9fr;
+    gap:24px;margin-top:32px;align-items:stretch;
+  }
+  .card{
+    background:linear-gradient(180deg,rgba(255,255,255,.02),rgba(255,255,255,.01));
+    border:1px solid var(--border);
+    border-radius:16px;
+    padding:22px;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+  }
+  h2.section{margin:0 0 10px;font-size:22px;font-weight:600}
+  .lead{font-size:18px;color:#d6dbff;margin-top:8px;line-height:1.55}
+
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .chip{
+    background:var(--chip);
+    border:1px solid var(--border);
+    padding:6px 10px;border-radius:999px;
+    font-size:13px;
+  }
+
+  .cta-bar{display:flex;gap:12px;margin-top:16px;flex-wrap:wrap}
+  .btn{
+    padding:10px 14px;
+    border-radius:10px;
+    border:1px solid var(--border);
+    background:#131a3a;
+    color:var(--text);font-weight:500;
+  }
+  .btn.primary{
+    background:linear-gradient(90deg,var(--accent-2),var(--accent));
+    color:#0b1020;
+    border:none;font-weight:700;
+  }
+
+  .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+  .col-4{grid-column:span 4}
+  .col-12{grid-column:span 12}
+  .col-6{grid-column:span 6}
+
+  .xp{display:flex;gap:14px}
+  .dot{
+    width:10px;height:10px;border-radius:50%;
+    background:var(--accent-2);margin-top:8px;
+  }
+  footer{
+    margin-top:32px;text-align:center;
+    color:var(--muted);font-size:14px;padding:20px;
+  }
+  @media(max-width:900px){
+    .hero{grid-template-columns:1fr}
+  }
+</style>
+</head>
+
+<body>
+
+<header class="nav">
+  <div class="nav-inner container">
+    <div class="brand">
+      <img class="avatar" src="profile.jpg" alt="Profile Photo">
+      <h1 style="font-size:18px;margin:0">Krishna Chaitanya Kandalai</h1>
+    </div>
+    <nav class="nav-links mono">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+<section class="hero">
+  <div class="card">
+    <h2 class="section">Associate Engineering Manager & Solution Architect</h2>
+    <p class="lead">
+      10+ years in delivering secure, automated data pipelines across BFSI & enterprise platforms using Ab Initio, Oracle SQL, Unix & CI/CD.
+    </p>
+
+    <div class="kpi" style="margin-top:8px;">
+      <div class="chip"><strong>20+ </strong> ETL Pipelines</div>
+      <div class="chip"><strong>5x </strong> Automation ROI</div>
+      <div class="chip">Cross Technologial solutions</div>
+    </div>
+
+    <div class="cta-bar">
+      <a class="btn primary" href="#contact">Hire Me</a>
+      <a class="btn" href="resume.pdf" download>📄 Download Resume (PDF)</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2 class="section">At a Glance</h2>
+    <div class="chips">
+      <span class="chip">Ab Initio</span><span class="chip">Oracle SQL</span>
+      <span class="chip">Unix Shell</span><span class="chip">Autosys</span>
+      <span class="chip">Jenkins</span><span class="chip">Data Governance</span>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section-wrap">
+  <div class="card">
+    <h2 class="section">About</h2>
+    <p>Experienced Data & ETL Engineering specialist in consulting and enterprise delivery across Virtusa, Accenture, Capgemini & Cognizant.</p>
+    <p class="mono">B.Tech — Electrical & Electronics Engineering</p>
+  </div>
+</section>
+
+<section id="skills" class="section-wrap">
+  <div class="grid">
+    <div class="card col-6">
+      <h2 class="section">Core Skills</h2>
+      <div class="chips">
+        <span class="chip">ETL Design</span>
+        <span class="chip">Ab Initio GDE/PDL</span>
+        <span class="chip">LINUX shell scripting</span>
+        <span class="chip">github</span>
+		<span class="chip">Python</span>
+		<span class="chip">bitbucket</span>
+		<span class="chip">Hadoop</span>
+		<span class="chip">Spark</span>
+	
+      </div>
+    </div>
+
+    <div class="card col-6">
+      <h2 class="section">Awards</h2>
+      <ul>
+		<li>Stellar Awards — Virtusa,Accenture </li>
+        <li>Winner — Electret Paper Presentation @CBIT - 2012 </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="section-wrap">
+  <div class="card">
+    <h2 class="section">Experience</h2>
+
+    <div class="xp"><div class="dot"></div>
+      <div>
+        <h3>Associate Engineering Manager</h3>
+        <p>Designed & modernized critical regulatory ETL pipelines.</p>
+      </div>
+    </div>
+
+    <div class="xp"><div class="dot"></div>
+      <div>
+        <h3>Consultant</h3>
+        <p>Optimized data job performance by 30–60% & enforced quality checks.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section-wrap">
+  <div class="grid">
+    <div class="card col-4">
+      <h3>Regulatory Data Mart</h3>
+      <p class="mono">Banking • (At present)</p>
+    </div>
+
+    <div class="card col-4">
+      <h3>ETL MIGRATION & SUPPORT </h3>
+      <p class="mono">Banking</p>
+    </div>
+
+    <div class="card col-4">
+      <h3>Enterprise Data Acquisition  &  Data Quality Framework</h3>
+      <p class="mono">Banking</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section-wrap">
+  <div class="card">
+    <h2 class="section">Contact</h2>
+    <p>📧 <a href="mailto:krishna.kandalay@gmail.com">krishna.kandalay@gmail.com</a></p>
+    <p>📞 <a href="tel:+919949624073">+91 99496 24073</a></p>
+    <p>🔗 <a href="https://www.linkedin.com/in/krishna-chaitanya-k-86a433106" target="_blank">LinkedIn Profile</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  © <span id="year"></span> Krishna Chaitanya Kandalai. All Rights Reserved.
+</footer>
+
+<script>
+// Auto year
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(link=>{
+  link.addEventListener('click',e=>{
+    e.preventDefault();
+    document.querySelector(link.getAttribute('href')).scrollIntoView({behavior:"smooth"});
+  });
+});
+</script>
+
+</body>
+</html>
